@@ -1,4 +1,4 @@
-# Parry
+# Parry, branched from the anti-cheat made for [Swordfighting Legends](https://www.roblox.com/games/78505961511211)
 
 A server-side anti-cheat for Roblox games: speed, teleport, fly and fling-by-spinning. It puts players back and reports
 them. It never kicks, bans or slows anyone; what to do about a flag is up to your game. MIT, Two Left Studios.
@@ -60,19 +60,16 @@ Parry.allow(victim, 4) -- until they have landed
 -- now fling the victim
 ```
 
-## Examples by style of game
-The games named are only there to show the style. They don't use or endorse Parry, except that Parry grew out of the anti-cheat
-in Swordfighting Legends.
-
-| Style | Like | How to set Parry up | You still need your own check for |
-|---|---|---|---|
-| Sword and melee fights | Swordfighting Legends, Blox Fruits | `solid` if players should bump. `allow` for dashes and knockback | faked hits, reach, cooldowns |
-| Shooters | RIVALS | `passThrough`. `allow` for slides and launch pads, `move` for each round's spawn | aimbots, shots through walls |
-| Steal and run | Steal a Brainrot | `solid` if players block each other. `allow` whoever a fling tool or trap hits | who may take what, and from how far |
-| Speed and obby | +1 Speed Keyboard Escape | `passThrough`. Raise `WalkSpeed` on the server, `move` to checkpoints | skipped stages, faked wins |
-| Roleplay | Brookhaven, Adopt Me! | `passThrough`. `move` for house and map teleports | cars and anyone sitting in one, trades |
-| Rounds | Murder Mystery 2 | `passThrough`. `move` everyone to the map and back | who sees whose role, faked hits |
-| Survival and fishing | 99 Nights in the Forest, Fish It! | `passThrough`. `move` between islands or camps | boats, item and catch amounts |
+## Examples by type of game
+| Type | How to set Parry up | You still need your own check for |
+|---|---|---|
+| Sword and melee fights | `solid` if players should bump. `allow` for dashes and knockback | faked hits, reach, cooldowns |
+| Shooters | `passThrough`. `allow` for slides and launch pads, `move` for each round's spawn | aimbots, shots through walls |
+| Steal and run | `solid` if players block each other. `allow` whoever a fling tool or trap hits | who may take what, and from how far |
+| Speed and obby | `passThrough`. Raise `WalkSpeed` on the server, `move` to checkpoints | skipped stages, faked wins |
+| Roleplay | `passThrough`. `move` for house and map teleports | cars and anyone sitting in one, trades |
+| Rounds | `passThrough`. `move` everyone to the map and back | who sees whose role, faked hits |
+| Survival and fishing | `passThrough`. `move` between islands or camps | boats, item and catch amounts |
 
 Speed boosts have to set `WalkSpeed` on the server. Set only on the player's device, they look like a speed hack.
 

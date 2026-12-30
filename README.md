@@ -2,14 +2,14 @@
 
 ![Parry: a blocky fighter parries a cheat away](images/banner.png)
 
-A server-side anti-cheat for Roblox games: speed, teleport, fly and fling-by-spinning. It puts players back and reports
+A server-side anti-cheat for Roblox games: speed hacks, flying, teleporting and flinging other players. It puts players back and reports
 them. It never kicks, bans or slows anyone; what to do about a flag is up to your game. MIT, Two Left Studios.
 
 **Where it stands:** the anti-cheat it comes from runs live in Swordfighting Legends and has put real exploiters back. Parry is
 the bare-bones version, reworked to fit any game. It passes 44 automated tests, but this version hasn't run in a live game
 yet, so try it in yours before you act on its flags.
 
-![1. Somebody cheats. 2. Parry puts them back. 3. Your game gets a flag and decides what happens.](images/how-it-works.png)
+![1. Somebody cheats: speed, fly, teleport or fling. 2. Parry puts them back. 3. Your game gets a flag and decides what happens.](images/how-it-works.png)
 
 ## Install
 - Rojo: `rojo serve` in this folder (or copy `src/Parry` into your project under ServerScriptService).

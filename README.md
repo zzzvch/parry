@@ -93,7 +93,3 @@ Speed boosts have to set `WalkSpeed` on the server. Set only on the player's dev
 
 ## Tests
 With [Lune](https://github.com/lune-org/lune), in this folder: `lune run tests/run`
-
-## Credit
-The movement check is a changed copy of **MoveCheck** from
-[studio-kits/roblox-agent-skills](https://github.com/studio-kits/roblox-agent-skills) (MIT). See `THIRD_PARTY.md`.

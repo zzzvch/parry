@@ -6,8 +6,9 @@ A server-side anti-cheat for Roblox games: speed hacks, flying, teleporting and 
 them. It never kicks, bans or slows anyone; what to do about a flag is up to your game. MIT, Two Left Studios.
 
 **Where it stands:** the anti-cheat it comes from runs live in Swordfighting Legends and has put real exploiters back. Parry is
-the bare-bones version, reworked to fit any game. It passes 44 automated tests, but this version hasn't run in a live game
-yet, so try it in yours before you act on its flags.
+the bare-bones version, reworked to fit any game. It passes 44 automated tests. In Roblox Studio with two players, the speed, fly and
+teleport checks, `allow` and `move` worked. Stopping a real fling isn't proven there yet, and this version hasn't run in a live
+game, so try it in yours before you act on its flags.
 
 ![1. Somebody cheats: speed, fly, teleport or fling. 2. Parry puts them back. 3. Your game gets a flag and decides what happens.](images/how-it-works.png)
 

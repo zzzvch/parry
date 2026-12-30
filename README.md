@@ -17,6 +17,7 @@ version hasn't run in a live game yet, so try it in yours before you act on its 
 - Rojo: `rojo serve` in this folder (or copy `src/Parry` into your project under ServerScriptService).
 - By hand: in ServerScriptService make a ModuleScript `Parry` with the code of `src/Parry/init.luau`, and inside it
   ModuleScripts `Settings`, `Movement`, `AntiFling` and `Strikes` from the files of the same names.
+- With a coding agent: point it at this repository and ask it to follow [`AGENTS.md`](AGENTS.md).
 
 ## Quick start
 In a Script in ServerScriptService:
@@ -93,3 +94,7 @@ Speed boosts have to set `WalkSpeed` on the server. Set only on the player's dev
 
 ## Tests
 With [Lune](https://github.com/lune-org/lune), in this folder: `lune run tests/run`
+
+## Make your own version
+Fork it and change what you like. `AGENTS.md` explains the files and the rules that keep honest players from being flagged.
+Keep `LICENSE` and `THIRD_PARTY.md` in your copy.

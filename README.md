@@ -6,9 +6,10 @@ A server-side anti-cheat for Roblox games: speed hacks, flying, teleporting and 
 them. It never kicks, bans or slows anyone; what to do about a flag is up to your game. MIT, Two Left Studios.
 
 **Where it stands:** the anti-cheat it comes from runs live in Swordfighting Legends and has put real exploiters back. Parry is
-the bare-bones version, reworked to fit any game. It passes 44 automated tests. In Roblox Studio with two players, the speed, fly and
-teleport checks, `allow` and `move` worked. Stopping a real fling isn't proven there yet, and this version hasn't run in a live
-game, so try it in yours before you act on its flags.
+the bare-bones version, reworked to fit any game. It passes 44 automated tests. In Roblox Studio with two players, it caught speed hacks, flying and teleporting,
+let `allow` and `move` through, and didn't flag an honest player. A spinning fling that threw a player 1,600 studs without Parry
+moved them 2 studs with it, and only the flinger was flagged. That was one round in each mode, with one kind of fling. This
+version hasn't run in a live game yet, so try it in yours before you act on its flags.
 
 ![1. Somebody cheats: speed, fly, teleport or fling. 2. Parry puts them back. 3. Your game gets a flag and decides what happens.](images/how-it-works.png)
 
@@ -84,6 +85,7 @@ Speed boosts have to set `WalkSpeed` on the server. Set only on the player's dev
 - Loose parts and vehicles that fling; anyone seated in a seat or vehicle is not checked.
 - Walking slightly fast (under the 30% tolerance), and walking through walls.
 - A fling without a spin the server can see.
+- A teleporter can keep a short step, up to about 30 studs at normal walking speed: the same slack that lets lag pass.
 - A cheat next to another player gets one free jump (no distance gained). Hovering perfectly still takes about 5 s to see.
 - A throw that only shows more than a second after the touch, or a connection slower than 1 s after being put back,
   can cost an honest player a strike. One strike is not a flag.

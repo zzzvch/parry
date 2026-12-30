@@ -1,0 +1,11 @@
+{
+  "name": "Parry",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "Parry": {
+        "$path": "src/Parry"
+      }
+    }
+  }
+}

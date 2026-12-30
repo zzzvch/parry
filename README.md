@@ -1,6 +1,6 @@
 # Parry, branched from the anti-cheat made for [Swordfighting Legends](https://www.roblox.com/games/78505961511211/Swordfighting-Legends)
 
-![Parry: a blocky fighter parries a cheat away](images/banner.png)
+![Parry: a blocky fighter blocks a cheat with a shield](images/banner.png)
 
 A server-side anti-cheat for Roblox games: speed hacks, flying, teleporting and flinging other players. It puts players back and reports
 them. It never kicks, bans or slows anyone; what to do about a flag is up to your game. MIT, Two Left Studios.
